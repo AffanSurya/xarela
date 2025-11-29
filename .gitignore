@@ -1,0 +1,47 @@
+# ================================
+# Global ignores for Xarela project
+# ================================
+node_modules/
+.next/
+dist/
+build/
+out/
+.cache/
+.vercel/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.log
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# TypeScript
+*.tsbuildinfo
+
+# Golang
+/backend/bin/
+/backend/build/
+/backend/tmp/
+/backend/dist/
+/backend/vendor/
+*.exe
+*.out
+*.test
+*.coverprofile
+
+# Database
+*.sql
+*.dump
+*.backup
+
+# Docker (optional)
+docker-data/
